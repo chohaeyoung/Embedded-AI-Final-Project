@@ -3,91 +3,7 @@
     "0.0": {
       "accuracy": 0.8515,
       "top5_accuracy": 0.9756,
-      "top10_accuracy": [
-        [
-          "goldfish, Carassius auratus",
-          1.0
-        ],
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          1.0
-        ],
-        [
-          "tiger shark, Galeocerdo cuvieri",
-          1.0
-        ],
-        [
-          "hammerhead, hammerhead shark",
-          1.0
-        ],
-        [
-          "stingray",
-          1.0
-        ],
-        [
-          "cock",
-          1.0
-        ],
-        [
-          "hen",
-          1.0
-        ],
-        [
-          "ostrich, Struthio camelus",
-          1.0
-        ],
-        [
-          "brambling, Fringilla montifringilla",
-          1.0
-        ],
-        [
-          "goldfinch, Carduelis carduelis",
-          1.0
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "restaurant, eating house, eating place, eatery",
-          0.7
-        ],
-        [
-          "chiffonier, commode",
-          0.8
-        ],
-        [
-          "cloak",
-          0.825
-        ],
-        [
-          "loupe, jeweler's loupe",
-          0.825
-        ],
-        [
-          "spotlight, spot",
-          0.825
-        ],
-        [
-          "Irish wolfhound",
-          0.85
-        ],
-        [
-          "briard",
-          0.85
-        ],
-        [
-          "dishwasher, dish washer, dishwashing machine",
-          0.85
-        ],
-        [
-          "hair slide",
-          0.85
-        ],
-        [
-          "hand-held computer, hand-held microcomputer",
-          0.85
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.541,
+      "top10pct_top5_accuracy": 1.0,
       "bottom10pct_top5_accuracy": 0.8975,
       "params": 86567656,
       "size_bytes": 346270624
@@ -97,91 +13,7 @@
     "0.2": {
       "accuracy": 0.6185,
       "top5_accuracy": 0.834425,
-      "top10_accuracy": [
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          1.0
-        ],
-        [
-          "goldfinch, Carduelis carduelis",
-          1.0
-        ],
-        [
-          "black and gold garden spider, Argiope aurantia",
-          1.0
-        ],
-        [
-          "prairie chicken, prairie grouse, prairie fowl",
-          1.0
-        ],
-        [
-          "toucan",
-          1.0
-        ],
-        [
-          "spoonbill",
-          1.0
-        ],
-        [
-          "American egret, great white heron, Egretta albus",
-          1.0
-        ],
-        [
-          "ruddy turnstone, Arenaria interpres",
-          1.0
-        ],
-        [
-          "Japanese spaniel",
-          1.0
-        ],
-        [
-          "Afghan hound, Afghan",
-          1.0
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "bloodhound, sleuthhound",
-          0.275
-        ],
-        [
-          "sarong",
-          0.35
-        ],
-        [
-          "bakery, bakeshop, bakehouse",
-          0.375
-        ],
-        [
-          "screwdriver",
-          0.375
-        ],
-        [
-          "tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui",
-          0.4
-        ],
-        [
-          "crayfish, crawfish, crawdad, crawdaddy",
-          0.4
-        ],
-        [
-          "toyshop",
-          0.4
-        ],
-        [
-          "velvet",
-          0.4
-        ],
-        [
-          "barbershop",
-          0.425
-        ],
-        [
-          "briard",
-          0.45
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.22225,
+      "top10pct_top5_accuracy": 0.986,
       "bottom10pct_top5_accuracy": 0.56275,
       "params": 75243040,
       "size_bytes": 300972160
@@ -189,91 +21,7 @@
     "0.4": {
       "accuracy": 0.022675,
       "top5_accuracy": 0.06285,
-      "top10_accuracy": [
-        [
-          "prayer rug, prayer mat",
-          0.8
-        ],
-        [
-          "scoreboard",
-          0.775
-        ],
-        [
-          "Polaroid camera, Polaroid Land camera",
-          0.725
-        ],
-        [
-          "menu",
-          0.725
-        ],
-        [
-          "ambulance",
-          0.7
-        ],
-        [
-          "trolleybus, trolley coach, trackless trolley",
-          0.7
-        ],
-        [
-          "loupe, jeweler's loupe",
-          0.675
-        ],
-        [
-          "entertainment center",
-          0.65
-        ],
-        [
-          "shower curtain",
-          0.65
-        ],
-        [
-          "lifeboat",
-          0.625
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "tench, Tinca tinca",
-          0.0
-        ],
-        [
-          "goldfish, Carassius auratus",
-          0.0
-        ],
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          0.0
-        ],
-        [
-          "tiger shark, Galeocerdo cuvieri",
-          0.0
-        ],
-        [
-          "hammerhead, hammerhead shark",
-          0.0
-        ],
-        [
-          "stingray",
-          0.0
-        ],
-        [
-          "hen",
-          0.0
-        ],
-        [
-          "ostrich, Struthio camelus",
-          0.0
-        ],
-        [
-          "brambling, Fringilla montifringilla",
-          0.0
-        ],
-        [
-          "goldfinch, Carduelis carduelis",
-          0.0
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.0,
+      "top10pct_top5_accuracy": 0.4,
       "bottom10pct_top5_accuracy": 0.0,
       "params": 63899980,
       "size_bytes": 255599920
@@ -281,91 +29,7 @@
     "0.6": {
       "accuracy": 0.001,
       "top5_accuracy": 0.005725,
-      "top10_accuracy": [
-        [
-          "matchstick",
-          1.0
-        ],
-        [
-          "pinwheel",
-          1.0
-        ],
-        [
-          "honeycomb",
-          0.975
-        ],
-        [
-          "pill bottle",
-          0.925
-        ],
-        [
-          "Polaroid camera, Polaroid Land camera",
-          0.875
-        ],
-        [
-          "Petri dish",
-          0.4
-        ],
-        [
-          "menu",
-          0.175
-        ],
-        [
-          "Granny Smith",
-          0.125
-        ],
-        [
-          "screen, CRT screen",
-          0.1
-        ],
-        [
-          "street sign",
-          0.075
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "tench, Tinca tinca",
-          0.0
-        ],
-        [
-          "goldfish, Carassius auratus",
-          0.0
-        ],
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          0.0
-        ],
-        [
-          "tiger shark, Galeocerdo cuvieri",
-          0.0
-        ],
-        [
-          "hammerhead, hammerhead shark",
-          0.0
-        ],
-        [
-          "electric ray, crampfish, numbfish, torpedo",
-          0.0
-        ],
-        [
-          "stingray",
-          0.0
-        ],
-        [
-          "cock",
-          0.0
-        ],
-        [
-          "hen",
-          0.0
-        ],
-        [
-          "ostrich, Struthio camelus",
-          0.0
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.0,
+      "top10pct_top5_accuracy": 0.057249999999999995,
       "bottom10pct_top5_accuracy": 0.0,
       "params": 52575364,
       "size_bytes": 210301456
@@ -375,91 +39,7 @@
     "0.2": {
       "accuracy": 0.8406,
       "top5_accuracy": 0.97165,
-      "top10_accuracy": [
-        [
-          "goldfish, Carassius auratus",
-          1.0
-        ],
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          1.0
-        ],
-        [
-          "tiger shark, Galeocerdo cuvieri",
-          1.0
-        ],
-        [
-          "hammerhead, hammerhead shark",
-          1.0
-        ],
-        [
-          "stingray",
-          1.0
-        ],
-        [
-          "hen",
-          1.0
-        ],
-        [
-          "ostrich, Struthio camelus",
-          1.0
-        ],
-        [
-          "brambling, Fringilla montifringilla",
-          1.0
-        ],
-        [
-          "goldfinch, Carduelis carduelis",
-          1.0
-        ],
-        [
-          "junco, snowbird",
-          1.0
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "restaurant, eating house, eating place, eatery",
-          0.725
-        ],
-        [
-          "chiffonier, commode",
-          0.775
-        ],
-        [
-          "loupe, jeweler's loupe",
-          0.775
-        ],
-        [
-          "sliding door",
-          0.8
-        ],
-        [
-          "velvet",
-          0.8
-        ],
-        [
-          "Irish wolfhound",
-          0.825
-        ],
-        [
-          "cloak",
-          0.825
-        ],
-        [
-          "letter opener, paper knife, paperknife",
-          0.825
-        ],
-        [
-          "minivan",
-          0.825
-        ],
-        [
-          "screen, CRT screen",
-          0.825
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.52325,
+      "top10pct_top5_accuracy": 1.0,
       "bottom10pct_top5_accuracy": 0.8860000000000001,
       "params": 75235355,
       "size_bytes": 300941420
@@ -467,91 +47,7 @@
     "0.4": {
       "accuracy": 0.782125,
       "top5_accuracy": 0.94395,
-      "top10_accuracy": [
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          1.0
-        ],
-        [
-          "stingray",
-          1.0
-        ],
-        [
-          "hen",
-          1.0
-        ],
-        [
-          "ostrich, Struthio camelus",
-          1.0
-        ],
-        [
-          "brambling, Fringilla montifringilla",
-          1.0
-        ],
-        [
-          "goldfinch, Carduelis carduelis",
-          1.0
-        ],
-        [
-          "junco, snowbird",
-          1.0
-        ],
-        [
-          "indigo bunting, indigo finch, indigo bird, Passerina cyanea",
-          1.0
-        ],
-        [
-          "robin, American robin, Turdus migratorius",
-          1.0
-        ],
-        [
-          "bulbul",
-          1.0
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "Windsor tie",
-          0.6
-        ],
-        [
-          "loupe, jeweler's loupe",
-          0.675
-        ],
-        [
-          "sweatshirt",
-          0.675
-        ],
-        [
-          "chiffonier, commode",
-          0.7
-        ],
-        [
-          "ladle",
-          0.7
-        ],
-        [
-          "power drill",
-          0.7
-        ],
-        [
-          "restaurant, eating house, eating place, eatery",
-          0.7
-        ],
-        [
-          "screwdriver",
-          0.7
-        ],
-        [
-          "spotlight, spot",
-          0.7
-        ],
-        [
-          "sunscreen, sunblock, sun blocker",
-          0.7
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.43225,
+      "top10pct_top5_accuracy": 1.0,
       "bottom10pct_top5_accuracy": 0.81475,
       "params": 63903054,
       "size_bytes": 255612216
@@ -559,91 +55,7 @@
     "0.6": {
       "accuracy": 0.393975,
       "top5_accuracy": 0.62095,
-      "top10_accuracy": [
-        [
-          "spoonbill",
-          1.0
-        ],
-        [
-          "proboscis monkey, Nasalis larvatus",
-          1.0
-        ],
-        [
-          "cliff dwelling",
-          1.0
-        ],
-        [
-          "freight car",
-          1.0
-        ],
-        [
-          "jack-o'-lantern",
-          1.0
-        ],
-        [
-          "wreck",
-          1.0
-        ],
-        [
-          "yellow lady's slipper, yellow lady-slipper, Cypripedium calceolus, Cypripedium parviflorum",
-          1.0
-        ],
-        [
-          "black and gold garden spider, Argiope aurantia",
-          0.975
-        ],
-        [
-          "Blenheim spaniel",
-          0.975
-        ],
-        [
-          "Welsh springer spaniel",
-          0.975
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "desk",
-          0.05
-        ],
-        [
-          "power drill",
-          0.05
-        ],
-        [
-          "eggnog",
-          0.05
-        ],
-        [
-          "disk brake, disc brake",
-          0.075
-        ],
-        [
-          "coho, cohoe, coho salmon, blue jack, silver salmon, Oncorhynchus kisutch",
-          0.1
-        ],
-        [
-          "CD player",
-          0.1
-        ],
-        [
-          "neck brace",
-          0.1
-        ],
-        [
-          "screwdriver",
-          0.1
-        ],
-        [
-          "suit, suit of clothes",
-          0.1
-        ],
-        [
-          "toyshop",
-          0.1
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.060250000000000005,
+      "top10pct_top5_accuracy": 0.919,
       "bottom10pct_top5_accuracy": 0.22375,
       "params": 52572290,
       "size_bytes": 210289160
@@ -651,278 +63,26 @@
   },
   "Variance + class variance pruning": {
     "0.2": {
-      "accuracy": 0.839725,
-      "top5_accuracy": 0.97125,
-      "top10_accuracy": [
-        [
-          "goldfish, Carassius auratus",
-          1.0
-        ],
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          1.0
-        ],
-        [
-          "tiger shark, Galeocerdo cuvieri",
-          1.0
-        ],
-        [
-          "hammerhead, hammerhead shark",
-          1.0
-        ],
-        [
-          "stingray",
-          1.0
-        ],
-        [
-          "hen",
-          1.0
-        ],
-        [
-          "ostrich, Struthio camelus",
-          1.0
-        ],
-        [
-          "brambling, Fringilla montifringilla",
-          1.0
-        ],
-        [
-          "goldfinch, Carduelis carduelis",
-          1.0
-        ],
-        [
-          "junco, snowbird",
-          1.0
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "restaurant, eating house, eating place, eatery",
-          0.7
-        ],
-        [
-          "loupe, jeweler's loupe",
-          0.775
-        ],
-        [
-          "chiffonier, commode",
-          0.8
-        ],
-        [
-          "sliding door",
-          0.8
-        ],
-        [
-          "cloak",
-          0.825
-        ],
-        [
-          "letter opener, paper knife, paperknife",
-          0.825
-        ],
-        [
-          "minivan",
-          0.825
-        ],
-        [
-          "screen, CRT screen",
-          0.825
-        ],
-        [
-          "spotlight, spot",
-          0.825
-        ],
-        [
-          "velvet",
-          0.825
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.52525,
-      "bottom10pct_top5_accuracy": 0.8885000000000001,
+      "accuracy": 0.840575,
+      "top5_accuracy": 0.971325,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.8847499999999999,
       "params": 75235355,
       "size_bytes": 300941420
     },
     "0.4": {
-      "accuracy": 0.752625,
-      "top5_accuracy": 0.9247,
-      "top10_accuracy": [
-        [
-          "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
-          1.0
-        ],
-        [
-          "hen",
-          1.0
-        ],
-        [
-          "ostrich, Struthio camelus",
-          1.0
-        ],
-        [
-          "goldfinch, Carduelis carduelis",
-          1.0
-        ],
-        [
-          "house finch, linnet, Carpodacus mexicanus",
-          1.0
-        ],
-        [
-          "junco, snowbird",
-          1.0
-        ],
-        [
-          "robin, American robin, Turdus migratorius",
-          1.0
-        ],
-        [
-          "tree frog, tree-frog",
-          1.0
-        ],
-        [
-          "terrapin",
-          1.0
-        ],
-        [
-          "Komodo dragon, Komodo lizard, dragon lizard, giant lizard, Varanus komodoensis",
-          1.0
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "ladle",
-          0.55
-        ],
-        [
-          "velvet",
-          0.575
-        ],
-        [
-          "power drill",
-          0.6
-        ],
-        [
-          "letter opener, paper knife, paperknife",
-          0.625
-        ],
-        [
-          "loupe, jeweler's loupe",
-          0.625
-        ],
-        [
-          "dishwasher, dish washer, dishwashing machine",
-          0.65
-        ],
-        [
-          "hair spray",
-          0.65
-        ],
-        [
-          "hand blower, blow dryer, blow drier, hair dryer, hair drier",
-          0.65
-        ],
-        [
-          "plunger, plumber's helper",
-          0.65
-        ],
-        [
-          "Windsor tie",
-          0.65
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.3975,
-      "bottom10pct_top5_accuracy": 0.764,
+      "accuracy": 0.7768,
+      "top5_accuracy": 0.941225,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.802,
       "params": 63903054,
       "size_bytes": 255612216
     },
     "0.6": {
-      "accuracy": 0.12415,
-      "top5_accuracy": 0.27135,
-      "top10_accuracy": [
-        [
-          "schooner",
-          0.95
-        ],
-        [
-          "prayer rug, prayer mat",
-          0.9
-        ],
-        [
-          "rapeseed",
-          0.9
-        ],
-        [
-          "freight car",
-          0.875
-        ],
-        [
-          "jack-o'-lantern",
-          0.875
-        ],
-        [
-          "shoji",
-          0.875
-        ],
-        [
-          "maze, labyrinth",
-          0.85
-        ],
-        [
-          "web site, website, internet site, site",
-          0.85
-        ],
-        [
-          "geyser",
-          0.85
-        ],
-        [
-          "black and gold garden spider, Argiope aurantia",
-          0.825
-        ]
-      ],
-      "bottom10_accuracy": [
-        [
-          "tench, Tinca tinca",
-          0.0
-        ],
-        [
-          "scorpion",
-          0.0
-        ],
-        [
-          "sea slug, nudibranch",
-          0.0
-        ],
-        [
-          "rock crab, Cancer irroratus",
-          0.0
-        ],
-        [
-          "American lobster, Northern lobster, Maine lobster, Homarus americanus",
-          0.0
-        ],
-        [
-          "spiny lobster, langouste, rock lobster, crawfish, crayfish, sea crawfish",
-          0.0
-        ],
-        [
-          "crayfish, crawfish, crawdad, crawdaddy",
-          0.0
-        ],
-        [
-          "toy poodle",
-          0.0
-        ],
-        [
-          "spider monkey, Ateles geoffroyi",
-          0.0
-        ],
-        [
-          "barracouta, snoek",
-          0.0
-        ]
-      ],
-      "bottom10pct_top1_accuracy": 0.0,
-      "bottom10pct_top5_accuracy": 0.007250000000000001,
+      "accuracy": 0.3174,
+      "top5_accuracy": 0.532575,
+      "top10pct_top5_accuracy": 0.8785,
+      "bottom10pct_top5_accuracy": 0.14475,
       "params": 52572290,
       "size_bytes": 210289160
     }
@@ -1757,6 +917,32 @@
       ],
       "bottom10pct_top1_accuracy": 0.0,
       "bottom10pct_top5_accuracy": 0.025,
+      "params": 52572290,
+      "size_bytes": 210289160
+    }
+  },
+  "Variance + CVaR pruning (no W2, alpha=0.8, kappa=0.3)": {
+    "0.2": {
+      "accuracy": 0.840675,
+      "top5_accuracy": 0.97155,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.8860000000000001,
+      "params": 75235355,
+      "size_bytes": 300941420
+    },
+    "0.4": {
+      "accuracy": 0.77855,
+      "top5_accuracy": 0.942825,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.8115000000000001,
+      "params": 63903054,
+      "size_bytes": 255612216
+    },
+    "0.6": {
+      "accuracy": 0.343775,
+      "top5_accuracy": 0.566375,
+      "top10pct_top5_accuracy": 0.887,
+      "bottom10pct_top5_accuracy": 0.17875,
       "params": 52572290,
       "size_bytes": 210289160
     }
