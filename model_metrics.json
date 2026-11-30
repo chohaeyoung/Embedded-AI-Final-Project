@@ -972,5 +972,83 @@
       "params": 52572290,
       "size_bytes": 210289160
     }
+  },
+  "Variance + class variance pruning2": {
+    "0.2": {
+      "accuracy": 0.840525,
+      "top5_accuracy": 0.97155,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.88575,
+      "params": 75235355,
+      "size_bytes": 300941420
+    },
+    "0.4": {
+      "accuracy": 0.77985,
+      "top5_accuracy": 0.9425,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.81,
+      "params": 63903054,
+      "size_bytes": 255612216
+    },
+    "0.6": {
+      "accuracy": 0.372725,
+      "top5_accuracy": 0.596675,
+      "top10pct_top5_accuracy": 0.9,
+      "bottom10pct_top5_accuracy": 0.2015,
+      "params": 52572290,
+      "size_bytes": 210289160
+    }
+  },
+  "Variance + class variance pruning3": {
+    "0.2": {
+      "accuracy": 0.82995,
+      "top5_accuracy": 0.9652,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.86875,
+      "params": 75233818,
+      "size_bytes": 300935272
+    },
+    "0.4": {
+      "accuracy": 0.69125,
+      "top5_accuracy": 0.88375,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.6552500000000001,
+      "params": 63903054,
+      "size_bytes": 255612216
+    },
+    "0.6": {
+      "accuracy": 0.090975,
+      "top5_accuracy": 0.20175,
+      "top10pct_top5_accuracy": 0.62075,
+      "bottom10pct_top5_accuracy": 0.0,
+      "params": 52570753,
+      "size_bytes": 210283012
+    }
+  },  
+  "Variance + CVaR pruning (shuffle q=0.99, alpha=0.9, kappa=1.0, gamma=4.0)": {
+    "0.2": {
+      "accuracy": 0.838775,
+      "top5_accuracy": 0.970925,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.8825,
+      "params": 75235355,
+      "size_bytes": 300941420
+    },
+    "0.4": {
+      "accuracy": 0.77355,
+      "top5_accuracy": 0.938175,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.80025,
+      "params": 63903054,
+      "size_bytes": 255612216
+    },
+    "0.6": {
+      "accuracy": 0.4254,
+      "top5_accuracy": 0.658375,
+      "top10pct_top5_accuracy": 0.9415,
+      "bottom10pct_top5_accuracy": 0.24625,
+      "params": 52572290,
+      "size_bytes": 210289160
+    }
   }
 }
