@@ -946,5 +946,31 @@
       "params": 52572290,
       "size_bytes": 210289160
     }
+  },
+  "Variance + CVaR pruning (shuffle q=0.99, alpha=0.9, kappa=1.0)": {
+    "0.2": {
+      "accuracy": 0.840275,
+      "top5_accuracy": 0.971375,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.8845000000000001,
+      "params": 75235355,
+      "size_bytes": 300941420
+    },
+    "0.4": {
+      "accuracy": 0.778725,
+      "top5_accuracy": 0.943425,
+      "top10pct_top5_accuracy": 1.0,
+      "bottom10pct_top5_accuracy": 0.81175,
+      "params": 63903054,
+      "size_bytes": 255612216
+    },
+    "0.6": {
+      "accuracy": 0.4215,
+      "top5_accuracy": 0.6523,
+      "top10pct_top5_accuracy": 0.92925,
+      "bottom10pct_top5_accuracy": 0.25525,
+      "params": 52572290,
+      "size_bytes": 210289160
+    }
   }
 }
