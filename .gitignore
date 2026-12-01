@@ -2,3 +2,4 @@
 data/
 __pycache__/
 val_images.tar.gz
+model_image_results.pt
