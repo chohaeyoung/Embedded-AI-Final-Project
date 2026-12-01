@@ -1,4 +1,11 @@
 .venv/
 data/
+checkpoints/
 __pycache__/
 val_images.tar.gz
+train-00000-of-00294.parquet
+train-00001-of-00294.parquet
+train-00002-of-00294.parquet
+train-00003-of-00294.parquet
+train-00004-of-00294.parquet
+train-00005-of-00294.parquet
