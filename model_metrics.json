@@ -1,0 +1,90 @@
+{
+  "Baseline": {
+    "0.0": {
+      "accuracy": 0.8515,
+      "top5_accuracy": 0.9756,
+      "params": 86567656,
+      "size_bytes": 346270624,
+      "latency_ms": 15.408392820008885,
+      "checkpoint": "checkpoints/Baseline_ratio0.00.pt"
+    }
+  },
+  "Variance-based pruning": {
+    "0.2": {
+      "accuracy": 0.8406,
+      "top5_accuracy": 0.97165,
+      "params": 75235355,
+      "size_bytes": 300941420,
+      "latency_ms": 13.948722380027903,
+      "checkpoint": "checkpoints/Variance-based_pruning_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.782125,
+      "top5_accuracy": 0.94395,
+      "params": 63903054,
+      "size_bytes": 255612216,
+      "latency_ms": 11.514266379945184,
+      "checkpoint": "checkpoints/Variance-based_pruning_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.393975,
+      "top5_accuracy": 0.62095,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 10.057590419928601,
+      "checkpoint": "checkpoints/Variance-based_pruning_ratio0.60.pt"
+    }
+  },
+  "Layer constrained VBP": {
+    "0.2": {
+      "accuracy": 0.842275,
+      "top5_accuracy": 0.9723,
+      "params": 75235355,
+      "size_bytes": 300941420,
+      "latency_ms": 14.441752520124282,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.734725,
+      "top5_accuracy": 0.91635,
+      "params": 63903054,
+      "size_bytes": 255612216,
+      "latency_ms": 11.862015119950229,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.465875,
+      "top5_accuracy": 0.712175,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 10.160814199934975,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.60.pt"
+    }
+  },
+  "Covariance VBP": {
+    "0.2": {
+      "accuracy": 0.83755,
+      "top5_accuracy": 0.970125,
+      "params": 75236892,
+      "size_bytes": 300947568,
+      "latency_ms": 13.545268199886777,
+      "checkpoint": "checkpoints/Covariance_VBP_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.75745,
+      "top5_accuracy": 0.92865,
+      "params": 63904591,
+      "size_bytes": 255618364,
+      "latency_ms": 12.022217880039534,
+      "checkpoint": "checkpoints/Covariance_VBP_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.3203,
+      "top5_accuracy": 0.537125,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 10.56893000008131,
+      "checkpoint": "checkpoints/Covariance_VBP_ratio0.60.pt"
+    }
+  }
+}
