@@ -3,628 +3,88 @@
     "0.0": {
       "accuracy": 0.8515,
       "top5_accuracy": 0.9756,
-      "top1_nfr": 0.0,
-      "class_relative_deviation_top1_nfr": 0.0,
-      "top5_nfr": 0.0,
-      "class_relative_deviation_top5_nfr": 0.0,
       "params": 86567656,
       "size_bytes": 346270624,
-      "latency_ms": 10.660221999933128,
+      "latency_ms": 15.408392820008885,
       "checkpoint": "checkpoints/Baseline_ratio0.00.pt"
-    }
-  },
-  "Structured magnitude pruning": {
-    "0.2": {
-      "accuracy": 0.6185,
-      "top5_accuracy": 0.834425,
-      "top1_nfr": 0.29794480328831474,
-      "class_relative_deviation_top1_nfr": 0.5202556118583049,
-      "top5_nfr": 0.14755022550225502,
-      "class_relative_deviation_top5_nfr": 0.6320131129076186,
-      "params": 75243040,
-      "size_bytes": 300972160,
-      "latency_ms": 9.727709999933722,
-      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.022675,
-      "top5_accuracy": 0.06285,
-      "top1_nfr": 0.9750733998825601,
-      "class_relative_deviation_top1_nfr": 0.039774383371594176,
-      "top5_nfr": 0.9362443624436244,
-      "class_relative_deviation_top5_nfr": 0.09036251828214971,
-      "params": 63899980,
-      "size_bytes": 255599920,
-      "latency_ms": 8.388837999918906,
-      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.001,
-      "top5_accuracy": 0.005725,
-      "top1_nfr": 0.998825601879037,
-      "class_relative_deviation_top1_nfr": 0.0021746031746031377,
-      "top5_nfr": 0.9942086920869209,
-      "class_relative_deviation_top5_nfr": 0.011509068678015513,
-      "params": 52575364,
-      "size_bytes": 210301456,
-      "latency_ms": 8.196607999925618,
-      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.60.pt"
     }
   },
   "Variance-based pruning": {
     "0.2": {
       "accuracy": 0.8406,
       "top5_accuracy": 0.97165,
-      "top1_nfr": 0.03150322959483265,
-      "class_relative_deviation_top1_nfr": 1.0495395851337368,
-      "top5_nfr": 0.007175071750717507,
-      "class_relative_deviation_top5_nfr": 1.5664835629185772,
       "params": 75235355,
       "size_bytes": 300941420,
-      "latency_ms": 21.06123599995044,
+      "latency_ms": 13.948722380027903,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.20.pt"
     },
     "0.4": {
       "accuracy": 0.782125,
       "top5_accuracy": 0.94395,
-      "top1_nfr": 0.10642982971227247,
-      "class_relative_deviation_top1_nfr": 0.7374603949039121,
-      "top5_nfr": 0.03641348913489135,
-      "class_relative_deviation_top5_nfr": 0.908589101495089,
       "params": 63903054,
       "size_bytes": 255612216,
-      "latency_ms": 19.7687080000469,
+      "latency_ms": 11.514266379945184,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.40.pt"
     },
     "0.6": {
       "accuracy": 0.393975,
       "top5_accuracy": 0.62095,
-      "top1_nfr": 0.5526717557251909,
-      "class_relative_deviation_top1_nfr": 0.3339765115789657,
-      "top5_nfr": 0.366389913899139,
-      "class_relative_deviation_top5_nfr": 0.4636479457862266,
       "params": 52572290,
       "size_bytes": 210289160,
-      "latency_ms": 16.234757999845897,
+      "latency_ms": 10.057590419928601,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.60.pt"
     }
   },
-  "Variance + class variance pruning": {
+  "Layer constrained VBP": {
     "0.2": {
-      "accuracy": 0.841,
-      "top5_accuracy": 0.97165,
-      "top1_nfr": 0.03126834997064005,
-      "class_relative_deviation_top1_nfr": 1.0540612770496565,
-      "top5_nfr": 0.00730319803198032,
-      "class_relative_deviation_top5_nfr": 1.5666570308800487,
+      "accuracy": 0.842275,
+      "top5_accuracy": 0.9723,
       "params": 75235355,
       "size_bytes": 300941420,
-      "latency_ms": 9.813259999864385,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning_ratio0.20.pt"
+      "latency_ms": 14.441752520124282,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.20.pt"
     },
     "0.4": {
-      "accuracy": 0.781525,
-      "top5_accuracy": 0.943325,
-      "top1_nfr": 0.10739870816206694,
-      "class_relative_deviation_top1_nfr": 0.7362122077569395,
-      "top5_nfr": 0.037156621566215665,
-      "class_relative_deviation_top5_nfr": 0.9132173548059711,
+      "accuracy": 0.734725,
+      "top5_accuracy": 0.91635,
       "params": 63903054,
       "size_bytes": 255612216,
-      "latency_ms": 9.802598000060243,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning_ratio0.40.pt"
+      "latency_ms": 11.862015119950229,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.40.pt"
     },
     "0.6": {
-      "accuracy": 0.387,
-      "top5_accuracy": 0.613475,
-      "top1_nfr": 0.56015854374633,
-      "class_relative_deviation_top1_nfr": 0.32402018260615445,
-      "top5_nfr": 0.37379561295612956,
-      "class_relative_deviation_top5_nfr": 0.4479881823987224,
+      "accuracy": 0.465875,
+      "top5_accuracy": 0.712175,
       "params": 52572290,
       "size_bytes": 210289160,
-      "latency_ms": 8.342647999888868,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning_ratio0.60.pt"
+      "latency_ms": 10.160814199934975,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.60.pt"
     }
   },
-  "Variance + class variance pruning2": {
+  "Covariance VBP": {
     "0.2": {
-      "accuracy": 0.839725,
-      "top5_accuracy": 0.970975,
-      "top1_nfr": 0.032560187903699356,
-      "class_relative_deviation_top1_nfr": 1.0263021841367082,
-      "top5_nfr": 0.00812320623206232,
-      "class_relative_deviation_top5_nfr": 1.5146945029979966,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 10.307690000008733,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning2_ratio0.20.pt"
+      "accuracy": 0.83755,
+      "top5_accuracy": 0.970125,
+      "params": 75236892,
+      "size_bytes": 300947568,
+      "latency_ms": 13.545268199886777,
+      "checkpoint": "checkpoints/Covariance_VBP_ratio0.20.pt"
     },
     "0.4": {
-      "accuracy": 0.73795,
-      "top5_accuracy": 0.917375,
-      "top1_nfr": 0.16015854374633,
-      "class_relative_deviation_top1_nfr": 0.636902665335116,
-      "top5_nfr": 0.06403751537515376,
-      "class_relative_deviation_top5_nfr": 0.7974026532057741,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 8.75071400005254,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning2_ratio0.40.pt"
+      "accuracy": 0.75745,
+      "top5_accuracy": 0.92865,
+      "params": 63904591,
+      "size_bytes": 255618364,
+      "latency_ms": 12.022217880039534,
+      "checkpoint": "checkpoints/Covariance_VBP_ratio0.40.pt"
     },
     "0.6": {
-      "accuracy": 0.080125,
-      "top5_accuracy": 0.1932,
-      "top1_nfr": 0.9095126247798003,
-      "class_relative_deviation_top1_nfr": 0.09562363771039885,
-      "top5_nfr": 0.8029161541615416,
-      "class_relative_deviation_top5_nfr": 0.18473047874101867,
+      "accuracy": 0.3203,
+      "top5_accuracy": 0.537125,
       "params": 52572290,
       "size_bytes": 210289160,
-      "latency_ms": 8.178396000075736,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning2_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (within block, shuffle q=0.99, alpha=0.9, gamma=4.0)": {
-    "0.2": {
-      "accuracy": 0.83955,
-      "top5_accuracy": 0.9712,
-      "top1_nfr": 0.0322665883734586,
-      "top10pct_top1_nfr": 0.1548071145869563,
-      "chance_top10pct_top1_nfr": 0.09611498176598741,
-      "top5_nfr": 0.007866953669536695,
-      "top10pct_top5_nfr": 0.04265573032407397,
-      "chance_top10pct_top5_nfr": 0.036940533179744675,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 9.784766000375384,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=4.0_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.7845,
-      "top5_accuracy": 0.94525,
-      "top1_nfr": 0.10408103347034645,
-      "top10pct_top1_nfr": 0.3486716479216072,
-      "chance_top10pct_top1_nfr": 0.20637290285910997,
-      "top5_nfr": 0.03543972939729397,
-      "top10pct_top5_nfr": 0.13797123586906868,
-      "chance_top10pct_top5_nfr": 0.09387816348275617,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 9.015376000461401,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=4.0_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.48785,
-      "top5_accuracy": 0.723225,
-      "top1_nfr": 0.4460070463887258,
-      "top10pct_top1_nfr": 0.859341872800626,
-      "chance_top10pct_top1_nfr": 0.598968863938039,
-      "top5_nfr": 0.26183886838868387,
-      "top10pct_top5_nfr": 0.6453482564860273,
-      "chance_top10pct_top5_nfr": 0.389476586591844,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 8.032546000613365,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=4.0_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (within block, shuffle q=0.99, alpha=0.9, gamma=8.0)": {
-    "0.2": {
-      "accuracy": 0.8398,
-      "top5_accuracy": 0.971075,
-      "top1_nfr": 0.031943628890193775,
-      "top10pct_top1_nfr": 0.15224086856899505,
-      "chance_top10pct_top1_nfr": 0.09550316270895486,
-      "top5_nfr": 0.00791820418204182,
-      "top10pct_top5_nfr": 0.04239410002819446,
-      "chance_top10pct_top5_nfr": 0.03708995831311234,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 21.26231200003531,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=8.0_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.7864,
-      "top5_accuracy": 0.947275,
-      "top1_nfr": 0.10173223722842044,
-      "top10pct_top1_nfr": 0.3469187579076638,
-      "chance_top10pct_top1_nfr": 0.20281717823571158,
-      "top5_nfr": 0.03328720787207872,
-      "top10pct_top5_nfr": 0.13284816145419862,
-      "chance_top10pct_top5_nfr": 0.09067479464077956,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 19.208872001618147,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=8.0_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.51775,
-      "top5_accuracy": 0.75285,
-      "top1_nfr": 0.41277157956547267,
-      "top10pct_top1_nfr": 0.8343052734501333,
-      "chance_top10pct_top1_nfr": 0.5652016549457733,
-      "top5_nfr": 0.23185731857318573,
-      "top10pct_top5_nfr": 0.5937730101414312,
-      "chance_top10pct_top5_nfr": 0.35516377624029716,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 15.692243999510538,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=8.0_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (within block, shuffle q=0.99, alpha=0.9, gamma=16.0)": {
-    "0.2": {
-      "accuracy": 0.840225,
-      "top5_accuracy": 0.971775,
-      "top1_nfr": 0.0315619495008808,
-      "top10pct_top1_nfr": 0.15582356324317465,
-      "chance_top10pct_top1_nfr": 0.09480709585027036,
-      "top5_nfr": 0.007456949569495695,
-      "top10pct_top5_nfr": 0.04414060617175942,
-      "chance_top10pct_top5_nfr": 0.03589583020459955,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 9.904865999415051,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=16.0_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.778325,
-      "top5_accuracy": 0.942725,
-      "top1_nfr": 0.11368173810921903,
-      "top10pct_top1_nfr": 0.3738021752215409,
-      "chance_top10pct_top1_nfr": 0.21897422395015997,
-      "top5_nfr": 0.0383610086100861,
-      "top10pct_top5_nfr": 0.14916957685301338,
-      "chance_top10pct_top5_nfr": 0.0988950903707976,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 9.283297999645583,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=16.0_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.449925,
-      "top5_accuracy": 0.685375,
-      "top1_nfr": 0.49010569583088665,
-      "top10pct_top1_nfr": 0.9046762292426791,
-      "chance_top10pct_top1_nfr": 0.6432765803394696,
-      "top5_nfr": 0.3005330053300533,
-      "top10pct_top5_nfr": 0.7267554803553256,
-      "chance_top10pct_top5_nfr": 0.4329110331407487,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 8.909305999113712,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_within_block_shuffle_q=0.99_alpha=0.9_gamma=16.0_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (per-neuron k=1..500, within block, shuffle q=0.99, gamma=2.0)": {
-    "0.2": {
-      "accuracy": 0.840475,
-      "top5_accuracy": 0.971475,
-      "top1_nfr": 0.03071051086318262,
-      "top10pct_top1_nfr": 0.1482676512373932,
-      "chance_top10pct_top1_nfr": 0.09342010521872197,
-      "top5_nfr": 0.007456949569495695,
-      "top10pct_top5_nfr": 0.042527495746148995,
-      "chance_top10pct_top5_nfr": 0.035993020028275445,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 22.64364199974807,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=2.0_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.7915,
-      "top5_accuracy": 0.947575,
-      "top1_nfr": 0.09568408690546096,
-      "top10pct_top1_nfr": 0.3340849491915322,
-      "chance_top10pct_top1_nfr": 0.194722847374974,
-      "top5_nfr": 0.032825953259532595,
-      "top10pct_top5_nfr": 0.13068280567738771,
-      "chance_top10pct_top5_nfr": 0.08969898552559737,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 19.775795999157708,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=2.0_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.4957,
-      "top5_accuracy": 0.723625,
-      "top1_nfr": 0.43620082207868466,
-      "top10pct_top1_nfr": 0.852811301221208,
-      "chance_top10pct_top1_nfr": 0.589593447883392,
-      "top5_nfr": 0.2612751127511275,
-      "top10pct_top5_nfr": 0.6460843241516616,
-      "chance_top10pct_top5_nfr": 0.3886470959141634,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 15.879955998971127,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=2.0_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (per-neuron k=1..500, within block, shuffle q=0.99, gamma=4.0)": {
-    "0.2": {
-      "accuracy": 0.8411,
-      "top5_accuracy": 0.971,
-      "top1_nfr": 0.03009395184967704,
-      "class_relative_deviation_top1_nfr": 1.1041837872154414,
-      "top5_nfr": 0.00781570315703157,
-      "class_relative_deviation_top5_nfr": 1.5274496948325613,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 21.312902000063332,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=4.0_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.795925,
-      "top5_accuracy": 0.948825,
-      "top1_nfr": 0.09048737522019965,
-      "class_relative_deviation_top1_nfr": 0.7843589560239249,
-      "top5_nfr": 0.031698441984419845,
-      "class_relative_deviation_top5_nfr": 0.9709555774418656,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 19.690189999964787,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=4.0_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.552975,
-      "top5_accuracy": 0.777575,
-      "top1_nfr": 0.37146212566059894,
-      "class_relative_deviation_top1_nfr": 0.4705628777832966,
-      "top5_nfr": 0.20628331283312834,
-      "class_relative_deviation_top5_nfr": 0.5998225818392955,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 15.807500000228174,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=4.0_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (per-neuron k=1..500, within block, shuffle q=0.99, gamma=8.0)": {
-    "0.2": {
-      "accuracy": 0.841525,
-      "top5_accuracy": 0.97195,
-      "top1_nfr": 0.028567234292425133,
-      "top10pct_top1_nfr": 0.14883875796207346,
-      "chance_top10pct_top1_nfr": 0.0894294553886091,
-      "top5_nfr": 0.006790692906929069,
-      "top10pct_top5_nfr": 0.04060619652744265,
-      "chance_top10pct_top5_nfr": 0.03430534517585795,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 21.623695999733172,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=8.0_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.796525,
-      "top5_accuracy": 0.949975,
-      "top1_nfr": 0.08987081620669407,
-      "top10pct_top1_nfr": 0.33805776580294805,
-      "chance_top10pct_top1_nfr": 0.18599368054444432,
-      "top5_nfr": 0.03072468224682247,
-      "top10pct_top5_nfr": 0.13737390047916362,
-      "chance_top10pct_top5_nfr": 0.087090586051956,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 19.43198000139091,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=8.0_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.54405,
-      "top5_accuracy": 0.765775,
-      "top1_nfr": 0.38159130945390485,
-      "top10pct_top1_nfr": 0.8332803075821927,
-      "chance_top10pct_top1_nfr": 0.5326283778240963,
-      "top5_nfr": 0.21825030750307503,
-      "top10pct_top5_nfr": 0.6075489026448778,
-      "chance_top10pct_top5_nfr": 0.3394604408293079,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 16.708711999235675,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=8.0_ratio0.60.pt"
-    }
-  },
-  "Variance + class variance pruning3": {
-    "0.2": {
-      "accuracy": 0.839675,
-      "top5_accuracy": 0.970875,
-      "top1_nfr": 0.03253082795067528,
-      "class_relative_deviation_top1_nfr": 1.0396180468043084,
-      "top5_nfr": 0.008276957769577696,
-      "class_relative_deviation_top5_nfr": 1.510414715546491,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 9.70439200016699,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning3_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.743725,
-      "top5_accuracy": 0.920375,
-      "top1_nfr": 0.15337639459776864,
-      "class_relative_deviation_top1_nfr": 0.643188436418551,
-      "top5_nfr": 0.06101373513735137,
-      "class_relative_deviation_top5_nfr": 0.8090859035145422,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 9.019228000142903,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning3_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.11375,
-      "top5_accuracy": 0.25565,
-      "top1_nfr": 0.8712566059894304,
-      "class_relative_deviation_top1_nfr": 0.12456579306754327,
-      "top5_nfr": 0.738929889298893,
-      "class_relative_deviation_top5_nfr": 0.22764514316129064,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 8.32094799989136,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning3_ratio0.60.pt"
-    }
-  },
-  "Variance + class variance pruning4": {
-    "0.2": {
-      "accuracy": 0.82975,
-      "top5_accuracy": 0.965175,
-      "top1_nfr": 0.0453904873752202,
-      "class_relative_deviation_top1_nfr": 0.898961983352946,
-      "top5_nfr": 0.014273267732677326,
-      "class_relative_deviation_top5_nfr": 1.277891730882296,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 9.834472000038659,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning4_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.666925,
-      "top5_accuracy": 0.86775,
-      "top1_nfr": 0.24048737522019964,
-      "class_relative_deviation_top1_nfr": 0.5690465868192653,
-      "top5_nfr": 0.11462177121771218,
-      "class_relative_deviation_top5_nfr": 0.6992109505571329,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 9.32587399987824,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning4_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.0809,
-      "top5_accuracy": 0.1823,
-      "top1_nfr": 0.9087199060481503,
-      "class_relative_deviation_top1_nfr": 0.10494102793279401,
-      "top5_nfr": 0.8140887658876589,
-      "class_relative_deviation_top5_nfr": 0.19462514241298245,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 8.713521999925433,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning4_ratio0.60.pt"
-    }
-  },
-  "Variance + class variance pruning5": {
-    "0.2": {
-      "accuracy": 0.82975,
-      "top5_accuracy": 0.965175,
-      "top1_nfr": 0.0453904873752202,
-      "class_relative_deviation_top1_nfr": 0.898961983352946,
-      "top5_nfr": 0.014273267732677326,
-      "class_relative_deviation_top5_nfr": 1.277891730882296,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 9.808979999943404,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning5_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.666925,
-      "top5_accuracy": 0.86775,
-      "top1_nfr": 0.24048737522019964,
-      "class_relative_deviation_top1_nfr": 0.5690465868192653,
-      "top5_nfr": 0.11462177121771218,
-      "class_relative_deviation_top5_nfr": 0.6992109505571329,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 9.445644000043103,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning5_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.0809,
-      "top5_accuracy": 0.1823,
-      "top1_nfr": 0.9087199060481503,
-      "class_relative_deviation_top1_nfr": 0.10494102793279401,
-      "top5_nfr": 0.8140887658876589,
-      "class_relative_deviation_top5_nfr": 0.19462514241298245,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 8.42653400002746,
-      "checkpoint": "checkpoints/Variance_class_variance_pruning5_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (per-neuron k=1..500, shuffle q=0.99, gamma=4.0)": {
-    "0.2": {
-      "accuracy": 0.839925,
-      "top5_accuracy": 0.970625,
-      "top1_nfr": 0.03235466823253083,
-      "class_relative_deviation_top1_nfr": 1.0453846624846763,
-      "top5_nfr": 0.008251332513325133,
-      "class_relative_deviation_top5_nfr": 1.5136887519494706,
-      "params": 75235355,
-      "size_bytes": 300941420,
-      "latency_ms": 10.666112000071735,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_shuffle_q=0.99_gamma=4.0_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.74875,
-      "top5_accuracy": 0.92365,
-      "top1_nfr": 0.14815032295948327,
-      "class_relative_deviation_top1_nfr": 0.6566856959747891,
-      "top5_nfr": 0.057374948749487495,
-      "class_relative_deviation_top5_nfr": 0.8034294262946335,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 10.015846000314923,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_shuffle_q=0.99_gamma=4.0_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.13755,
-      "top5_accuracy": 0.2774,
-      "top1_nfr": 0.844128009395185,
-      "class_relative_deviation_top1_nfr": 0.1489319560640552,
-      "top5_nfr": 0.7167127921279213,
-      "class_relative_deviation_top5_nfr": 0.2448722378254073,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 8.012809999927413,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_shuffle_q=0.99_gamma=4.0_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (per-neuron k=1..500, shuffle q=0.99, gamma=4.0) - ablation: CVaR ranking, VBP block allocation": {
-    "0.4": {
-      "accuracy": 0.781,
-      "top5_accuracy": 0.940825,
-      "top1_nfr": 0.10916030534351145,
-      "class_relative_deviation_top1_nfr": 0.7273820685714655,
-      "top5_nfr": 0.03987289872898729,
-      "class_relative_deviation_top5_nfr": 0.9017167736488968,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 8.9092779999919,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_shuffle_q=0.99_gamma=4.0_-_ablation_CVaR_ranking_VBP_block_allocation_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.3984,
-      "top5_accuracy": 0.621275,
-      "top1_nfr": 0.5478860833822666,
-      "class_relative_deviation_top1_nfr": 0.34396705876829353,
-      "top5_nfr": 0.3655442804428044,
-      "class_relative_deviation_top5_nfr": 0.4774724781470718,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 8.71363799997198,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_shuffle_q=0.99_gamma=4.0_-_ablation_CVaR_ranking_VBP_block_allocation_ratio0.60.pt"
-    }
-  },
-  "Variance + CVaR pruning (per-neuron k=1..500, shuffle q=0.99, gamma=4.0) - ablation: variance ranking, CVaR block allocation": {
-    "0.4": {
-      "accuracy": 0.764225,
-      "top5_accuracy": 0.93445,
-      "top1_nfr": 0.1285965942454492,
-      "class_relative_deviation_top1_nfr": 0.6695950277931033,
-      "top5_nfr": 0.04671484214842148,
-      "class_relative_deviation_top5_nfr": 0.8434105768313838,
-      "params": 63903054,
-      "size_bytes": 255612216,
-      "latency_ms": 8.473269999813056,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_shuffle_q=0.99_gamma=4.0_-_ablation_variance_ranking_CVaR_block_allocation_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.236875,
-      "top5_accuracy": 0.42665,
-      "top1_nfr": 0.7312977099236642,
-      "class_relative_deviation_top1_nfr": 0.22325576735072614,
-      "top5_nfr": 0.5645243952439525,
-      "class_relative_deviation_top5_nfr": 0.34401706501003704,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 9.218065999884857,
-      "checkpoint": "checkpoints/Variance_CVaR_pruning_per-neuron_k=1..500_shuffle_q=0.99_gamma=4.0_-_ablation_variance_ranking_CVaR_block_allocation_ratio0.60.pt"
+      "latency_ms": 10.56893000008131,
+      "checkpoint": "checkpoints/Covariance_VBP_ratio0.60.pt"
     }
   }
 }
