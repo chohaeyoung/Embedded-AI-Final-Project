@@ -5,7 +5,7 @@
       "top5_accuracy": 0.9756,
       "params": 86567656,
       "size_bytes": 346270624,
-      "latency_ms": 14.79169558000308,
+      "latency_ms": 12.7536160001182,
       "checkpoint": "checkpoints/Baseline_ratio0.00.pt"
     }
   },
@@ -15,7 +15,7 @@
       "top5_accuracy": 0.97165,
       "params": 75235355,
       "size_bytes": 300941420,
-      "latency_ms": 11.192962000013722,
+      "latency_ms": 11.315290000929963,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.20.pt"
     },
     "0.4": {
@@ -23,7 +23,7 @@
       "top5_accuracy": 0.94395,
       "params": 63903054,
       "size_bytes": 255612216,
-      "latency_ms": 10.397303999989163,
+      "latency_ms": 10.751901999756228,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.40.pt"
     },
     "0.6": {
@@ -31,33 +31,33 @@
       "top5_accuracy": 0.62095,
       "params": 52572290,
       "size_bytes": 210289160,
-      "latency_ms": 10.01426799998626,
+      "latency_ms": 10.035424000088824,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.60.pt"
     }
   },
   "Layer constrained VBP": {
     "0.2": {
-      "accuracy": 0.842275,
-      "top5_accuracy": 0.9723,
+      "accuracy": 0.844725,
+      "top5_accuracy": 0.973375,
       "params": 75235355,
       "size_bytes": 300941420,
-      "latency_ms": 11.147361999974237,
+      "latency_ms": 12.255455999984406,
       "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.20.pt"
     },
     "0.4": {
-      "accuracy": 0.734725,
-      "top5_accuracy": 0.91635,
+      "accuracy": 0.790675,
+      "top5_accuracy": 0.948725,
       "params": 63903054,
       "size_bytes": 255612216,
-      "latency_ms": 10.499108000003616,
+      "latency_ms": 11.946696000813972,
       "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.40.pt"
     },
     "0.6": {
-      "accuracy": 0.465875,
-      "top5_accuracy": 0.712175,
+      "accuracy": 0.477525,
+      "top5_accuracy": 0.71805,
       "params": 52572290,
       "size_bytes": 210289160,
-      "latency_ms": 9.591305999974793,
+      "latency_ms": 10.460453999985475,
       "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.60.pt"
     }
   },
@@ -93,7 +93,7 @@
       "top5_accuracy": 0.834425,
       "params": 75243040,
       "size_bytes": 300972160,
-      "latency_ms": 13.796578059996136,
+      "latency_ms": 11.562844000727637,
       "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.20.pt"
     },
     "0.4": {
@@ -101,7 +101,7 @@
       "top5_accuracy": 0.06285,
       "params": 63899980,
       "size_bytes": 255599920,
-      "latency_ms": 10.265546000014183,
+      "latency_ms": 10.335439999762457,
       "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.40.pt"
     },
     "0.6": {
@@ -109,8 +109,86 @@
       "top5_accuracy": 0.005725,
       "params": 52575364,
       "size_bytes": 210301456,
-      "latency_ms": 9.584138000036546,
+      "latency_ms": 9.985989999549929,
       "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.60.pt"
+    }
+  },
+  "Layer constrained VBP + corr (sub)": {
+    "0.2": {
+      "accuracy": 0.843675,
+      "top5_accuracy": 0.9726,
+      "params": 75235355,
+      "size_bytes": 300941420,
+      "latency_ms": 11.58569399980479,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_corr_sub_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.789275,
+      "top5_accuracy": 0.9465,
+      "params": 63903054,
+      "size_bytes": 255612216,
+      "latency_ms": 10.757760000124108,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_corr_sub_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.483575,
+      "top5_accuracy": 0.7242,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 11.02233400059049,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_corr_sub_ratio0.60.pt"
+    }
+  },
+  "Layer constrained VBP + corr (mul)": {
+    "0.2": {
+      "accuracy": 0.8418,
+      "top5_accuracy": 0.972575,
+      "params": 75235355,
+      "size_bytes": 300941420,
+      "latency_ms": 11.201465999911306,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_corr_mul_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.781675,
+      "top5_accuracy": 0.942275,
+      "params": 63903054,
+      "size_bytes": 255612216,
+      "latency_ms": 11.938207999774022,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_corr_mul_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.41125,
+      "top5_accuracy": 0.642775,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 10.369939999800408,
+      "checkpoint": "checkpoints/Layer_constrained_VBP_corr_mul_ratio0.60.pt"
+    }
+  },
+  "Sequential VBP (equal damage)": {
+    "0.2": {
+      "accuracy": 0.843275,
+      "top5_accuracy": 0.973125,
+      "params": 75236892,
+      "size_bytes": 300947568,
+      "latency_ms": 12.338786000036635,
+      "checkpoint": "checkpoints/Sequential_VBP_equal_damage_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.793625,
+      "top5_accuracy": 0.952975,
+      "params": 63904591,
+      "size_bytes": 255618364,
+      "latency_ms": 11.818027999979677,
+      "checkpoint": "checkpoints/Sequential_VBP_equal_damage_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.596775,
+      "top5_accuracy": 0.828775,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 10.13297799960128,
+      "checkpoint": "checkpoints/Sequential_VBP_equal_damage_ratio0.60.pt"
     }
   }
 }

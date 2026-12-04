@@ -2,7 +2,12 @@
 data/
 checkpoints/
 checkpoints_ft/
+checkpoints_obs/
+imagenet_data.py
+Final_project_OBS.ipynb
 __pycache__/
 val_images.tar.gz
 model_image_results.pt
 model_image_results_ft.pt
+model_image_results_obs.pt
+block_sensitivity_obs.pt

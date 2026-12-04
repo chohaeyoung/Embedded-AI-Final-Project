@@ -1,0 +1,160 @@
+{
+  "Baseline": {
+    "0.0": {
+      "accuracy": 0.7978695652173913,
+      "top5_accuracy": 0.9505434782608696,
+      "params": 22050664,
+      "size_bytes": 88202656,
+      "latency_ms": 7.895323999400716,
+      "checkpoint": "checkpoints_obs/Baseline_ratio0.00.pt"
+    }
+  },
+  "Structured magnitude pruning": {
+    "0.2": {
+      "accuracy": 0.7761956521739131,
+      "top5_accuracy": 0.9418478260869565,
+      "params": 19216130,
+      "size_bytes": 76864520,
+      "latency_ms": 8.029387999995379,
+      "checkpoint": "checkpoints_obs/Structured_magnitude_pruning_ratio0.20.pt",
+      "block_ratios": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.5,
+        0.9,
+        0.9
+      ],
+      "predicted_calib_loss_increase": -0.03705844902992239,
+      "calib_loss_increase": 0.018718420505523636
+    },
+    "0.4": {
+      "accuracy": 0.7119782608695652,
+      "top5_accuracy": 0.9099130434782609,
+      "params": 16382365,
+      "size_bytes": 65529460,
+      "latency_ms": 8.021498000016436,
+      "checkpoint": "checkpoints_obs/Structured_magnitude_pruning_ratio0.40.pt",
+      "block_ratios": [
+        0.0,
+        0.0,
+        0.0,
+        0.15,
+        0.7,
+        0.9,
+        0.1,
+        0.05,
+        0.4,
+        0.7,
+        0.9,
+        0.9
+      ],
+      "predicted_calib_loss_increase": 0.04705289340019225,
+      "calib_loss_increase": 0.3530612602233886
+    },
+    "0.6": {
+      "accuracy": 0.5350217391304348,
+      "top5_accuracy": 0.7794130434782609,
+      "params": 13547062,
+      "size_bytes": 54188248,
+      "latency_ms": 7.876176000136184,
+      "checkpoint": "checkpoints_obs/Structured_magnitude_pruning_ratio0.60.pt",
+      "block_ratios": [
+        0.1,
+        0.0,
+        0.05,
+        0.9,
+        0.9,
+        0.9,
+        0.8,
+        0.6,
+        0.45,
+        0.7,
+        0.9,
+        0.9
+      ],
+      "predicted_calib_loss_increase": 0.19014485049247742,
+      "calib_loss_increase": 1.4945079627037048
+    }
+  },
+  "Structured OBS": {
+    "0.2": {
+      "accuracy": 0.786695652173913,
+      "top5_accuracy": 0.9460869565217391,
+      "params": 19215361,
+      "size_bytes": 76861444,
+      "latency_ms": 8.053121999837458,
+      "checkpoint": "checkpoints_obs/Structured_OBS_ratio0.20.pt",
+      "block_ratios": [
+        0.1,
+        0.1,
+        0.25,
+        0.0,
+        0.25,
+        0.05,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.9,
+        0.65
+      ],
+      "predicted_calib_loss_increase": -0.09522064733505275,
+      "calib_loss_increase": -0.05296028184890744
+    },
+    "0.4": {
+      "accuracy": 0.7638695652173914,
+      "top5_accuracy": 0.9380869565217391,
+      "params": 16380827,
+      "size_bytes": 65523308,
+      "latency_ms": 8.265098000265425,
+      "checkpoint": "checkpoints_obs/Structured_OBS_ratio0.40.pt",
+      "block_ratios": [
+        0.25,
+        0.4,
+        0.4,
+        0.35,
+        0.6,
+        0.15,
+        0.3,
+        0.0,
+        0.0,
+        0.6,
+        0.9,
+        0.85
+      ],
+      "predicted_calib_loss_increase": -0.07042554879188534,
+      "calib_loss_increase": 0.03345576405525208
+    },
+    "0.6": {
+      "accuracy": 0.6894782608695652,
+      "top5_accuracy": 0.8994565217391305,
+      "params": 13547062,
+      "size_bytes": 54188248,
+      "latency_ms": 8.067721999977948,
+      "checkpoint": "checkpoints_obs/Structured_OBS_ratio0.60.pt",
+      "block_ratios": [
+        0.4,
+        0.6,
+        0.5,
+        0.9,
+        0.65,
+        0.8,
+        0.5,
+        0.0,
+        0.2,
+        0.9,
+        0.9,
+        0.85
+      ],
+      "predicted_calib_loss_increase": 0.025214244604110703,
+      "calib_loss_increase": 0.37648028993606564
+    }
+  }
+}
