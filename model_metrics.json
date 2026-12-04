@@ -5,7 +5,7 @@
       "top5_accuracy": 0.9756,
       "params": 86567656,
       "size_bytes": 346270624,
-      "latency_ms": 15.408392820008885,
+      "latency_ms": 12.797714000007545,
       "checkpoint": "checkpoints/Baseline_ratio0.00.pt"
     }
   },
@@ -15,7 +15,7 @@
       "top5_accuracy": 0.97165,
       "params": 75235355,
       "size_bytes": 300941420,
-      "latency_ms": 13.948722380027903,
+      "latency_ms": 11.192962000013722,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.20.pt"
     },
     "0.4": {
@@ -23,7 +23,7 @@
       "top5_accuracy": 0.94395,
       "params": 63903054,
       "size_bytes": 255612216,
-      "latency_ms": 11.514266379945184,
+      "latency_ms": 10.397303999989163,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.40.pt"
     },
     "0.6": {
@@ -31,7 +31,7 @@
       "top5_accuracy": 0.62095,
       "params": 52572290,
       "size_bytes": 210289160,
-      "latency_ms": 10.057590419928601,
+      "latency_ms": 10.01426799998626,
       "checkpoint": "checkpoints/Variance-based_pruning_ratio0.60.pt"
     }
   },
@@ -41,7 +41,7 @@
       "top5_accuracy": 0.9723,
       "params": 75235355,
       "size_bytes": 300941420,
-      "latency_ms": 14.441752520124282,
+      "latency_ms": 11.147361999974237,
       "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.20.pt"
     },
     "0.4": {
@@ -49,7 +49,7 @@
       "top5_accuracy": 0.91635,
       "params": 63903054,
       "size_bytes": 255612216,
-      "latency_ms": 11.862015119950229,
+      "latency_ms": 10.499108000003616,
       "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.40.pt"
     },
     "0.6": {
@@ -57,7 +57,7 @@
       "top5_accuracy": 0.712175,
       "params": 52572290,
       "size_bytes": 210289160,
-      "latency_ms": 10.160814199934975,
+      "latency_ms": 9.591305999974793,
       "checkpoint": "checkpoints/Layer_constrained_VBP_ratio0.60.pt"
     }
   },
@@ -85,6 +85,32 @@
       "size_bytes": 210289160,
       "latency_ms": 10.56893000008131,
       "checkpoint": "checkpoints/Covariance_VBP_ratio0.60.pt"
+    }
+  },
+  "Structured magnitude pruning": {
+    "0.2": {
+      "accuracy": 0.6185,
+      "top5_accuracy": 0.834425,
+      "params": 75243040,
+      "size_bytes": 300972160,
+      "latency_ms": 11.522908000001735,
+      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.022675,
+      "top5_accuracy": 0.06285,
+      "params": 63899980,
+      "size_bytes": 255599920,
+      "latency_ms": 10.265546000014183,
+      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.001,
+      "top5_accuracy": 0.005725,
+      "params": 52575364,
+      "size_bytes": 210301456,
+      "latency_ms": 9.584138000036546,
+      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.60.pt"
     }
   }
 }

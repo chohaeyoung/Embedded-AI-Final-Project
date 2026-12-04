@@ -1,0 +1,144 @@
+{
+  "Baseline": {
+    "0.0": {
+      "accuracy": 0.80265,
+      "top5_accuracy": 0.95235,
+      "top1_nfr": 0.0,
+      "class_deviation_top1_nfr": 0.0,
+      "top5_nfr": 0.0,
+      "class_deviation_top5_nfr": 0.0,
+      "params": 22050664,
+      "size_bytes": 88202656,
+      "latency_ms": 6.492121999908704,
+      "checkpoint": "checkpoints_ft/Baseline_ratio0.00.pt"
+    }
+  },
+  "Structured magnitude pruning": {
+    "0.2": {
+      "accuracy": 0.73205,
+      "top5_accuracy": 0.9157,
+      "top1_nfr": 0.12128574098299383,
+      "class_deviation_top1_nfr": 0.0968297596744952,
+      "top5_nfr": 0.04688402373077125,
+      "class_deviation_top5_nfr": 0.04707053137287662,
+      "params": 19217668,
+      "size_bytes": 76870672,
+      "latency_ms": 6.466465999947104,
+      "checkpoint": "checkpoints_ft/Structured_magnitude_pruning_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.45125,
+      "top5_accuracy": 0.69455,
+      "top1_nfr": 0.462156606241824,
+      "class_deviation_top1_nfr": 0.20890060509329408,
+      "top5_nfr": 0.27642148369822017,
+      "class_deviation_top5_nfr": 0.1650112918085709,
+      "params": 16384672,
+      "size_bytes": 65538688,
+      "latency_ms": 6.677609999969718,
+      "checkpoint": "checkpoints_ft/Structured_magnitude_pruning_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.0399,
+      "top5_accuracy": 0.1099,
+      "top1_nfr": 0.9542141655765277,
+      "class_deviation_top1_nfr": 0.06449706048693468,
+      "top5_nfr": 0.8857037853730246,
+      "class_deviation_top5_nfr": 0.12649129197573925,
+      "params": 13542448,
+      "size_bytes": 54169792,
+      "latency_ms": 6.328016000006755,
+      "checkpoint": "checkpoints_ft/Structured_magnitude_pruning_ratio0.60.pt"
+    }
+  },
+  "Variance-based pruning": {
+    "0.2": {
+      "accuracy": 0.77435,
+      "top5_accuracy": 0.9437,
+      "top1_nfr": 0.06466081106335264,
+      "class_deviation_top1_nfr": 0.06739319265763416,
+      "top5_nfr": 0.01695805113666194,
+      "class_deviation_top5_nfr": 0.025679053341783616,
+      "params": 19215361,
+      "size_bytes": 76861444,
+      "latency_ms": 7.053905999928247,
+      "checkpoint": "checkpoints_ft/Variance-based_pruning_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.7223,
+      "top5_accuracy": 0.92315,
+      "top1_nfr": 0.13623621752943374,
+      "class_deviation_top1_nfr": 0.11051168656197066,
+      "top5_nfr": 0.04032131044258938,
+      "class_deviation_top5_nfr": 0.04425652649053221,
+      "params": 16380827,
+      "size_bytes": 65523308,
+      "latency_ms": 6.461934000144538,
+      "checkpoint": "checkpoints_ft/Variance-based_pruning_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.5447,
+      "top5_accuracy": 0.8136,
+      "top1_nfr": 0.3515853734504454,
+      "class_deviation_top1_nfr": 0.17847348998996748,
+      "top5_nfr": 0.15335748411823386,
+      "class_deviation_top5_nfr": 0.10613339173188621,
+      "params": 13546293,
+      "size_bytes": 54185172,
+      "latency_ms": 6.308900000185531,
+      "checkpoint": "checkpoints_ft/Variance-based_pruning_ratio0.60.pt"
+    }
+  },
+  "Variance + CVaR pruning (per-neuron k=1..500, within block, shuffle q=0.99, gamma=4.0)": {
+    "0.2": {
+      "accuracy": 0.7753,
+      "top5_accuracy": 0.9441,
+      "top1_nfr": 0.06484769202018315,
+      "class_deviation_top1_nfr": 0.07161203987051956,
+      "top5_nfr": 0.016328030660996484,
+      "class_deviation_top5_nfr": 0.025374249453123516,
+      "params": 19215361,
+      "size_bytes": 76861444,
+      "latency_ms": 6.444867999925918,
+      "checkpoint": "checkpoints_ft/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=4.0_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.73505,
+      "top5_accuracy": 0.9273,
+      "top1_nfr": 0.11929234411013517,
+      "class_deviation_top1_nfr": 0.10692298849567984,
+      "top5_nfr": 0.03654118758859663,
+      "class_deviation_top5_nfr": 0.042689755249816275,
+      "params": 16380827,
+      "size_bytes": 65523308,
+      "latency_ms": 6.509058000010555,
+      "checkpoint": "checkpoints_ft/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=4.0_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.5732,
+      "top5_accuracy": 0.8178,
+      "top1_nfr": 0.3153927614776054,
+      "class_deviation_top1_nfr": 0.19466293352197403,
+      "top5_nfr": 0.148527327138132,
+      "class_deviation_top5_nfr": 0.11742731208492525,
+      "params": 13546293,
+      "size_bytes": 54185172,
+      "latency_ms": 6.170194000042102,
+      "checkpoint": "checkpoints_ft/Variance_CVaR_pruning_per-neuron_k=1..500_within_block_shuffle_q=0.99_gamma=4.0_ratio0.60.pt"
+    }
+  },
+  "Structured magnitude pruning + FT": {
+    "0.4": {
+      "accuracy": 0.74495,
+      "top5_accuracy": 0.92175,
+      "top1_nfr": 0.10639755808883075,
+      "class_deviation_top1_nfr": 0.08668787586735067,
+      "top5_nfr": 0.0415813513939203,
+      "class_deviation_top5_nfr": 0.0435645769941488,
+      "params": 16384672,
+      "size_bytes": 65538688,
+      "latency_ms": 6.159200000074634,
+      "checkpoint": "checkpoints_ft/Structured_magnitude_pruning_FT_ratio0.40.pt"
+    }
+  }
+}
