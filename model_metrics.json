@@ -60,41 +60,5 @@
       "latency_ms": 9.664351640006998,
       "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.60.pt"
     }
-  },
-  "Sequential VBP (equal damage)": {
-    "0.2": {
-      "accuracy": 0.843275,
-      "top5_accuracy": 0.973125,
-      "params": 75236892,
-      "size_bytes": 300947568,
-      "latency_ms": 14.205915259981339,
-      "checkpoint": "checkpoints/Sequential_VBP_equal_damage_ratio0.20.pt"
-    },
-    "0.4": {
-      "accuracy": 0.793625,
-      "top5_accuracy": 0.952975,
-      "params": 63904591,
-      "size_bytes": 255618364,
-      "latency_ms": 11.90211613997235,
-      "checkpoint": "checkpoints/Sequential_VBP_equal_damage_ratio0.40.pt"
-    },
-    "0.6": {
-      "accuracy": 0.596775,
-      "top5_accuracy": 0.828775,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 9.890580600040266,
-      "checkpoint": "checkpoints/Sequential_VBP_equal_damage_ratio0.60.pt"
-    }
-  },
-  "Sequential VBP": {
-    "0.6": {
-      "accuracy": 0.5853,
-      "top5_accuracy": 0.825525,
-      "params": 52572290,
-      "size_bytes": 210289160,
-      "latency_ms": 10.0016114799746,
-      "checkpoint": "checkpoints/Sequential_VBP_ratio0.60.pt"
-    }
   }
 }
