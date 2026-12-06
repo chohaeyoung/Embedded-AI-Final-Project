@@ -7,5 +7,3 @@ __pycache__/
 val_images.tar.gz
 model_image_results.pt
 model_image_results_ft.pt
-
-
