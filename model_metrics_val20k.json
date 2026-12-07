@@ -1,0 +1,100 @@
+{
+  "Baseline": {
+    "0.0": {
+      "accuracy": 0.85495,
+      "top5_accuracy": 0.97565,
+      "params": 86567656,
+      "size_bytes": 346270624,
+      "latency_ms": 11.778543999971589,
+      "checkpoint": "checkpoints/Baseline_ratio0.00.pt"
+    }
+  },
+  "Structured magnitude pruning": {
+    "0.2": {
+      "accuracy": 0.622,
+      "top5_accuracy": 0.8344,
+      "params": 75243040,
+      "size_bytes": 300972160,
+      "latency_ms": 10.267440000316128,
+      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.0234,
+      "top5_accuracy": 0.0633,
+      "params": 63899980,
+      "size_bytes": 255599920,
+      "latency_ms": 9.202862000238383,
+      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.001,
+      "top5_accuracy": 0.0057,
+      "params": 52575364,
+      "size_bytes": 210301456,
+      "latency_ms": 8.847894000646193,
+      "checkpoint": "checkpoints/Structured_magnitude_pruning_ratio0.60.pt"
+    }
+  },
+  "Variance-based pruning": {
+    "0.2": {
+      "accuracy": 0.84295,
+      "top5_accuracy": 0.9714,
+      "params": 75235355,
+      "size_bytes": 300941420,
+      "latency_ms": 10.019028001115657,
+      "checkpoint": "checkpoints/Variance-based_pruning_ratio0.20.pt"
+    },
+    "0.4": {
+      "accuracy": 0.7846,
+      "top5_accuracy": 0.94375,
+      "params": 63903054,
+      "size_bytes": 255612216,
+      "latency_ms": 9.519587999384385,
+      "checkpoint": "checkpoints/Variance-based_pruning_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.3912,
+      "top5_accuracy": 0.62005,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 8.684661999868695,
+      "checkpoint": "checkpoints/Variance-based_pruning_ratio0.60.pt"
+    }
+  },
+  "Sequential+group KL+DP (K=3)": {
+    "0.4": {
+      "accuracy": 0.80445,
+      "top5_accuracy": 0.95625,
+      "params": 63903054,
+      "size_bytes": 255612216,
+      "latency_ms": 9.895878001116216,
+      "checkpoint": "checkpoints/Sequential_group_KL_DP_K=3_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.6641,
+      "top5_accuracy": 0.88115,
+      "params": 52570753,
+      "size_bytes": 210283012,
+      "latency_ms": 8.955975999997463,
+      "checkpoint": "checkpoints/Sequential_group_KL_DP_K=3_ratio0.60.pt"
+    }
+  },
+  "Sequential+group KL+DP (K=4)": {
+    "0.4": {
+      "accuracy": 0.8021,
+      "top5_accuracy": 0.9554,
+      "params": 63903054,
+      "size_bytes": 255612216,
+      "latency_ms": 10.252055999008007,
+      "checkpoint": "checkpoints/Sequential_group_KL_DP_K=4_ratio0.40.pt"
+    },
+    "0.6": {
+      "accuracy": 0.6606,
+      "top5_accuracy": 0.87665,
+      "params": 52572290,
+      "size_bytes": 210289160,
+      "latency_ms": 8.854793998470996,
+      "checkpoint": "checkpoints/Sequential_group_KL_DP_K=4_ratio0.60.pt"
+    }
+  }
+}
