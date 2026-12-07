@@ -5,3 +5,4 @@ imagenet_data.py
 __pycache__/
 val_images.tar.gz
 model_image_results.pt
+nano_bundle.zip
