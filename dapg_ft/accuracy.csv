@@ -1,0 +1,8 @@
+model,ratio,top1,top5
+Baseline,0.0,0.8549500107765198,0.9756500124931335
+Dependency Aware Pruning with Grouping,0.2,0.8492000102996826,0.9732499718666077
+Dependency Aware Pruning with Grouping + FT,0.2,0.8479499816894531,0.9739999771118164
+Dependency Aware Pruning with Grouping,0.4,0.8170499801635742,0.9600499868392944
+Dependency Aware Pruning with Grouping + FT,0.4,0.8375999927520752,0.9692999720573425
+Dependency Aware Pruning with Grouping,0.6,0.7092499732971191,0.902999997138977
+Dependency Aware Pruning with Grouping + FT,0.6,0.81045001745224,0.9542499780654907
