@@ -6,6 +6,119 @@ ChungAng University Embedded AI Final Project
 
 ImageNet 사전학습 ViT-B/16의 MLP 은닉 뉴런을 같은 수만큼 제거할 때, 어떤 뉴런을 어느 블록에서 제거해야 분류 정확도가 더 잘 유지되는지 비교한다. 비교 대상은 Magnitude Based Pruning, Variance Based Pruning(VBP), 그리고 제안 방법인 **Dependency Aware Pruning with Grouping(DAPG)** 이다. 코드와 자세한 설명은 모두 [Final_project.ipynb](Final_project.ipynb)에 있다.
 
+## 1. 실행 명령 (Commands)
+
+코드는 모두 [Final_project.ipynb](Final_project.ipynb)에 있다. 노트북을 위에서부터 한 번 실행하면 압축, 벤치마크 평가, Jetson Nano 번들 생성이 차례로 끝난다.
+
+## 파일 구성
+
+| 파일 | 내용 |
+| --- | --- |
+| [Final_project.ipynb](Final_project.ipynb) | 실험 전체 (0~10장) |
+| [model_metrics.json](model_metrics.json) | 모델·제거율별 Top-1, Top-5, 파라미터 수, 크기, latency |
+| [dapg_kl_results.json](dapg_kl_results.json) | DAPG 중간 결과 (단일 블록 KL 표, 상호작용 행렬, 그룹, 블록별 비율) |
+| [requirements.txt](requirements.txt) | 필요한 패키지 |
+| [val_images.tar.gz](val_images.tar.gz) | 경량화 및 성능 평가에 활용한 ImageNet-1k 데이터 |
+
+ var_images.tar.gz 파일은 [Hugging Face ILSVRC/imagenet-1k](https://huggingface.co/datasets/ILSVRC/imagenet-1k/tree/main/data)에서 다운받았다.
+
+
+실행하면 다음 파일이 생긴다. `checkpoints/`, `data/`, `model_image_results.pt`, `nano_bundle.zip`은 저장소에 포함하지 않는다.
+
+| 경로 | 내용 |
+| --- | --- |
+| `checkpoints/<모델명>_ratio0.xx.pt` | 모델·제거율별 가중치 (`state_dict`) |
+| `model_image_results.pt` | 평가 이미지별 Top-1·Top-5 정답 여부 |
+| `dapg_ft/` | 파인튜닝 전후 정확도 표와 그래프 |
+| `nano_bundle.zip` | Jetson Nano 실행 번들 |
+
+
+### 준비
+
+```bash
+pip install -r requirements.txt
+```
+
+- ImageNet-1k 검증 세트 압축 파일을 `val_images.tar.gz`라는 이름으로 저장소 루트에 둔다. 파일명이 `_nXXXXXXXX.JPEG`처럼 synset ID로 끝나야 하고, 1,000개 클래스에 50장씩 있어야 한다. 첫 실행 때 `data/imagenet1k/val/`에 클래스별 폴더로 풀린다 (Colab에서는 `/content/imagenet1k/val`).
+
+### 경량화와 벤치마크 평가 (Benchmark Evaluation)
+
+| 단계 | 노트북 | 생성물 |
+| --- | --- | --- |
+| 경량화: Pruning | 5장 (Magnitude), 6장 (VBP), 7장 (DAPG) | `checkpoints/<모델명>_ratio0.xx.pt`, `dapg_kl_results.json` |
+| 파인튜닝 | 9장 | `checkpoints/Dependency_Aware_Pruning_with_Grouping_FT_ratio0.xx.pt` |
+| 벤치마크 평가 | 4~7장 (모델을 만든 직후 `record_metrics`로 평가), 8장 (비교 표와 그래프), 9장 (튜닝 전후 비교) | `model_metrics.json`, `model_image_results.pt`, `dapg_ft/accuracy.csv`, `dapg_ft/accuracy.png` |
+| Jetson Nano 번들 | 10장 | `nano_bundle.zip` |
+
+- 각 경량화 방법 당 대략 30~40 분이 소요된다. 하지만 현재 성능을 기록하는 record_metrics 함수에서 해당 단계를 뛰어넘고 저장된 결과를 불러오도록 설정되어있다. 만약 처음부터 실험을 원한다면 아래와 같이 record_metrics의 re_test 인자를 True로 변경한다..
+
+```
+record_metrics("Structured magnitude pruning", pruned_model, ratio, re_test=True)
+```
+
+- 벤치마크는 평가 이미지 20,000장의 Top-1·Top-5, 파라미터 수, `state_dict` 크기, latency(배치 크기 1, 10회 예열 후 50회 평균)를 측정한다.
+- 7장은 6장의 통계를, 9장은 7장의 체크포인트를, 10장은 9장의 제거율 0.6 체크포인트를 사용하므로 순서대로 실행한다.
+- 이미 평가한 모델은 `model_image_results.pt`에 저장된 결과를 다시 쓰고, 9장은 튜닝된 체크포인트가 있으면 재학습하지 않는다. 처음부터 다시 측정하려면 해당 파일을 지운다.
+
+### Jetson Nano 추론 (Inference)
+
+위 명령으로 만든 `nano_bundle.zip`을 Jetson Nano로 복사한 뒤 실행한다.
+
+```bash
+unzip nano_bundle.zip
+cd nano_bundle
+python3 -m pip install --user --no-deps timm  # timm이 없을 때만
+python3 nano_infer.py --input samples/images \
+  --checkpoint checkpoints/dapg_ft_ratio0.60.pt \
+  --out-dir outputs --device cuda
+```
+
+- JetPack/Python과 호환되는 PyTorch, torchvision, timm, NumPy, Pillow가 필요하다.
+- `--input`에는 `samples/images` 폴더(평가 이미지 100장)나 이미지 한 장의 경로를 준다.
+- `--device`를 생략하면 CUDA를 쓸 수 있을 때 GPU를, 아니면 CPU를 선택한다. `--device cuda`를 주면 CUDA가 없을 때 오류를 낸다.
+- `outputs/run.log`에 예측·Top-1 정확도·평균 시간이, `outputs/predictions.csv`에 이미지별 정답·예측·확률·시간이, `outputs/predictions/`에 정답과 예측을 표시한 이미지가 남는다.
+
+## 2. 모델 파일 (Model Files)
+
+따로 내려받아야 하는 모델 파일은 없다. 체크포인트는 저장소에 포함하지 않으며(파일당 약 200~330 MiB), 모두 위의 노트북 실행 명령으로 생성된다.
+
+| 모델 파일 | 얻는 방법 |
+| --- | --- |
+| 사전학습 ViT-B/16 | 1장의 `timm.create_model("vit_base_patch16_224", pretrained=True)`가 Hugging Face Hub(`timm/vit_base_patch16_224.augreg2_in21k_ft_in1k`)에서 자동으로 내려받는다 |
+| `checkpoints/Baseline_ratio0.00.pt` | 4장 |
+| `checkpoints/Structured_magnitude_pruning_ratio0.xx.pt` | 5장 |
+| `checkpoints/Variance-based_pruning_ratio0.xx.pt` | 6장 |
+| `checkpoints/Dependency_Aware_Pruning_with_Grouping_ratio0.xx.pt` | 7장 |
+| `checkpoints/Dependency_Aware_Pruning_with_Grouping_FT_ratio0.xx.pt` | 9장 (7장의 체크포인트를 지식 증류로 튜닝) |
+| `nano_bundle.zip` 안의 `checkpoints/dapg_ft_ratio0.60.pt` | 10장 (9장의 제거율 0.6 체크포인트를 복사) |
+
+`xx`는 제거율 20, 40, 60이다. 체크포인트는 모두 PyTorch `state_dict`이고, 블록마다 MLP 은닉 크기가 다르므로 노트북의 `load_checkpoint`처럼 `fc1`·`fc2` 크기를 체크포인트에 맞춘 뒤 불러온다.
+
+## 3. 모델 변환 (Model Conversion)
+
+Jetson Nano 추론에 모델 변환은 필요 없다. Jetson Nano에서도 PyTorch로 추론하며, ONNX나 TensorRT로 바꾸지 않고 9장의 `state_dict` 체크포인트(`.pt`)를 그대로 쓴다.
+
+변환 대신 10장의 셀이 실행에 필요한 파일을 `nano_bundle.zip`으로 묶는다.
+
+1. `checkpoints/Dependency_Aware_Pruning_with_Grouping_FT_ratio0.60.pt`를 `nano_bundle/checkpoints/dapg_ft_ratio0.60.pt`로 복사한다. 이름만 바뀌고 내용은 같다.
+2. 추론 스크립트 `nano_infer.py`, 전처리 설정·클래스 이름·샘플 정답이 담긴 `metadata.json`, 평가 이미지 100장(`samples/images`), 실행 명령을 적은 `JETSON_COMMANDS.txt`를 함께 넣는다.
+3. 번들의 전처리 결과와 모델 출력이 노트북의 것과 일치하는지 확인한 뒤 압축한다.
+
+`nano_infer.py`는 체크포인트에 저장된 `fc1`·`fc2` 가중치의 크기를 읽어 블록별 MLP 은닉 크기를 맞춘 뒤 가중치를 불러오므로, Pruning된 구조를 따로 내보낼 필요가 없다.
+
+## 실험 설정
+
+- **모델**: timm `vit_base_patch16_224` (파라미터 86,567,656개). 전처리는 사전학습 가중치의 평가 설정을 따른다.
+- **제거율**: 0.2, 0.4, 0.6
+- **환경**: Python 3.13.9, PyTorch 2.15.0 (ROCm), torchvision 0.29.2, AMD Radeon RX 6800 (16 GiB)
+- **데이터**: ImageNet-1k 검증 세트의 클래스별 50장을 시드 42로 섞어 나눈다.
+
+| 구분 | 클래스당 | 전체 | 용도 |
+| --- | ---: | ---: | --- |
+| 보정 | 10장 | 10,000장 | 활성값 통계, DAPG의 KL 측정 |
+| 평가 | 20장 | 20,000장 | 모든 모델의 Top-1·Top-5 비교 |
+| 파인튜닝 | 전용 20장 + 보정 10장 | 30,000장 | 지식 증류 |
+
 ## 결과
 
 평가 이미지 20,000장에서 측정한 파인튜닝 전 결과다. 제거율은 MLP 은닉 뉴런 중 제거한 비율이다.
@@ -87,19 +200,6 @@ I_{lm} = \mathcal{D}_{lm}(r_l, r_m) - \mathcal{D}_l(r_l) - \mathcal{D}_m(r_m)
 
 여러 블록을 함께 줄인 실측 KL은 단일 블록 KL의 합보다 크고, 제거율 0.6에서는 약 3.8배다. 그룹 간 배분을 실측 KL로 정하면 시작점보다 KL이 낮아진다.
 
-## 실험 설정
-
-- **모델**: timm `vit_base_patch16_224` (파라미터 86,567,656개). 전처리는 사전학습 가중치의 평가 설정을 따른다.
-- **제거율**: 0.2, 0.4, 0.6
-- **환경**: Python 3.13.9, PyTorch 2.15.0 (ROCm), torchvision 0.29.2, AMD Radeon RX 6800 (16 GiB)
-- **데이터**: ImageNet-1k 검증 세트의 클래스별 50장을 시드 42로 섞어 나눈다.
-
-| 구분 | 클래스당 | 전체 | 용도 |
-| --- | ---: | ---: | --- |
-| 보정 | 10장 | 10,000장 | 활성값 통계, DAPG의 KL 측정 |
-| 평가 | 20장 | 20,000장 | 모든 모델의 Top-1·Top-5 비교 |
-| 파인튜닝 | 전용 20장 + 보정 10장 | 30,000장 | 지식 증류 |
-
 ## 파인튜닝 (9장)
 
 DAPG로 줄인 제거율 0.2, 0.4, 0.6 모델을 각각 지식 증류로 튜닝한다.
@@ -111,51 +211,5 @@ DAPG로 줄인 제거율 0.2, 0.4, 0.6 모델을 각각 지식 증류로 튜닝�
 
 튜닝 전후의 Top-1·Top-5는 `dapg_ft/accuracy.csv`와 `dapg_ft/accuracy.png`에 저장된다.
 
-## Jetson Nano 실행 (10장)
 
-10장의 셀은 제거율 0.6의 파인튜닝된 DAPG 모델 하나를 `nano_bundle.zip`으로 묶는다. 번들에는 PyTorch 체크포인트(변환 없음), 추론 스크립트 `nano_infer.py`, `metadata.json`, 평가 이미지 100장(`samples/images`)이 들어 있다.
 
-Jetson Nano에서 압축을 풀고 `nano_bundle` 폴더에서 실행한다.
-
-```bash
-python3 nano_infer.py --input samples/images \
-  --checkpoint checkpoints/dapg_ft_ratio0.60.pt \
-  --out-dir outputs --device cuda
-```
-
-- JetPack/Python과 호환되는 PyTorch, torchvision, timm, NumPy, Pillow가 필요하다.
-- `--device`를 생략하면 CUDA를 쓸 수 있을 때 GPU를, 아니면 CPU를 선택한다. `--device cuda`를 주면 CUDA가 없을 때 오류를 낸다.
-- `outputs/run.log`에 예측·Top-1 정확도·평균 시간이, `outputs/predictions.csv`에 이미지별 정답·예측·확률·시간이, `outputs/predictions/`에 정답과 예측을 표시한 이미지가 남는다.
-
-## 실행 방법
-
-```bash
-pip install -r requirements.txt
-```
-
-1. ImageNet-1k 검증 세트 압축 파일을 `val_images.tar.gz`라는 이름으로 저장소 루트에 둔다. 파일명이 `_nXXXXXXXX.JPEG`처럼 synset ID로 끝나야 하고, 1,000개 클래스에 50장씩 있어야 한다. 첫 실행 때 `data/imagenet1k/val/`에 클래스별 폴더로 풀린다 (Colab에서는 `/content/imagenet1k/val`).
-2. [Final_project.ipynb](Final_project.ipynb)를 위에서부터 순서대로 실행한다. 7장은 6장의 통계를, 9장은 7장의 체크포인트를, 10장은 9장의 제거율 0.6 체크포인트를 사용한다.
-
-이미 평가한 모델은 `model_image_results_val20k.pt`에 저장된 결과를 다시 쓰고, 9장은 튜닝된 체크포인트가 있으면 재학습하지 않는다. 처음부터 다시 측정하려면 해당 파일을 지운다.
-
-## 파일 구성
-
-| 파일 | 내용 |
-| --- | --- |
-| [Final_project.ipynb](Final_project.ipynb) | 실험 전체 (0~10장) |
-| [model_metrics_val20k.json](model_metrics_val20k.json) | 모델·제거율별 Top-1, Top-5, 파라미터 수, 크기, latency |
-| [kl_group_dp_vit_base_patch16_224.json](kl_group_dp_vit_base_patch16_224.json) | DAPG 중간 결과 (단일 블록 KL 표, 상호작용 행렬, 그룹, 블록별 비율) |
-| [requirements.txt](requirements.txt) | 필요한 패키지 |
-
-실행하면 다음 파일이 생긴다. `checkpoints/`, `data/`, `model_image_results_val20k.pt`는 저장소에 포함하지 않는다.
-
-| 경로 | 내용 |
-| --- | --- |
-| `checkpoints/<모델명>_ratio0.xx.pt` | 모델·제거율별 가중치 (`state_dict`) |
-| `model_image_results_val20k.pt` | 평가 이미지별 Top-1·Top-5 정답 여부 |
-| `dapg_ft/` | 파인튜닝 전후 정확도 표와 그래프 |
-| `nano_bundle.zip` | Jetson Nano 실행 번들 |
-
-## License
-
-[MIT](LICENSE)
