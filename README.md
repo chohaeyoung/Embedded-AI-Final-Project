@@ -35,6 +35,8 @@ ImageNet 사전학습 ViT-B/16의 MLP 은닉 뉴런을 같은 수만큼 제거�
 
 ### 준비
 
+- Windows에서 아래 명령만 실행하면 CPU 전용 PyTorch가 설치되고, 노트북은 오류 없이 CPU로 실행된다. NVIDIA GPU를 쓰려면 먼저 <https://pytorch.org/get-started/locally/>의 명령으로 같은 버전(`torch==2.15.0`, `torchvision==0.29.2`)의 CUDA 빌드를 설치한 뒤 아래 명령을 실행한다. 노트북 앞부분의 `GPU available: True` 출력으로 확인할 수 있다.
+
 ```bash
 pip install -r requirements.txt
 ```
